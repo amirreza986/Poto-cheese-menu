@@ -90,7 +90,7 @@ const items = [
     "color1": "#3a3010",
     "color2": "#7a6a20",
     "badges": [],
-    "available": true,
+    "available": false,
     "soon": true
   },
   {
